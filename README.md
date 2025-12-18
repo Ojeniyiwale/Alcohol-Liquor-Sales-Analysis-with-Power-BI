@@ -2,6 +2,7 @@
 
 # Alcohol-Liquor-Sales-Analysis-with-Power-BI
 Power BI sales analysis project uncovering trends, revenue drivers, and operational insights in the alcohol and liquor industry.
+
 📌 Project Overview
 This project analyzes retail, warehouse, and transfer sales of alcoholic and liquor products using Power BI. 
 The goal is to transform raw sales data into actionable business insights by identifying revenue drivers, supplier and product performance, sales trends, and operational cost leakages.
